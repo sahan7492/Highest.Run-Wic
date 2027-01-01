@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্লেয়ার ম্যাচভিত্তিক রান ও উইকেট যোগ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏏 প্লেয়ার অটো-যোগ রান ও উইকেট</h1>
+        <p class="subtitle">একই নাম দিলে ম্যাচ সংখ্যা, রান ও উইকেট অটোমেটিক পুরনোটার সাথে যোগ হবে</p>
+
+        <!-- সামারি -->
+        <div class="stats">
+            <div class="stat-box">
+                <span>মোট প্লেয়ার</span>
+                <strong id="totalPlayers">0</strong>
+            </div>
+            <div class="stat-box">
+                <span>মোট রান</span>
+                <strong id="totalRuns">0</strong>
+            </div>
+            <div class="stat-box">
+                <span>মোট উইকেট</span>
+                <strong id="totalWickets">0</strong>
+            </div>
+        </div>
+
+        <!-- ইনপুট ফর্ম -->
+        <div class="form-row">
+            <input type="text" id="playerName" placeholder="প্লেয়ারের নাম (যেমন: Sahan)">
+            <input type="number" id="playerRuns" placeholder="আজকের রান" min="0" value="0">
+            <input type="number" id="playerWickets" placeholder="আজকের উইকেট" min="0" value="0">
+            <button id="addBtn" class="btn-add">যোগ করুন</button>
+        </div>
+
+        <!-- টেবিল -->
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>প্লেয়ার</th>
+                        <th>ম্যাচ</th>
+                        <th>সর্বশেষ যোগ</th>
+                        <th>মোট রান</th>
+                        <th>মোট উইকেট</th>
+                        <th>মুছুন</th>
+                    </tr>
+                </thead>
+                <tbody id="listBody"></tbody>
+            </table>
+        </div>
+
+        <button id="clearAllBtn" class="btn-clear">সব মুছে ফেলুন</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
